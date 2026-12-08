@@ -15,5 +15,7 @@ MySQL
 HTML5
 CSS3
 Bootstrap
+
 Estado
+
 🚧 En desarrollo
